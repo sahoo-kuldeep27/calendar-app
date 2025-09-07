@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Colorful Capsule Calendar with Countdown & Petals</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container-calendar">
+        <div id="event-section">
+            <h3>Add Event</h3>
+            <input type="date" id="eventDate" />
+            <input type="text" id="eventTitle" placeholder="Event Title" />
+            <input type="text" id="eventDescription" placeholder="Event Description" />
+            <button onclick="addEvent()">Add</button>
+        </div>
+        <div id="monthAndYear"></div>
+        <div class="button-container-calendar">
+            <button onclick="previous()">‹</button>
+            <button onclick="next()">›</button>
+        </div>
+        <table id="calendar">
+            <thead id="thead-month"></thead>
+            <tbody id="calendar-body"></tbody>
+        </table>
+        <div class="footer-container-calendar">
+            <label for="month">Jump To: </label>
+            <select id="month" onchange="jump()"></select>
+            <select id="year" onchange="jump()"></select>
+        </div>
+        <div id="reminder-section">
+            <h3>Reminders & Countdown</h3>
+            <ul id="reminderList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
